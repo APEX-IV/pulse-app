@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "wJT1k3ZK8OZXC953ajb8G"
+uri = "file://artifacts/pulse/assets/images/icon.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "ex97lZjzaRM651e-gWW0T"
+uri = "file://artifacts/pulse/assets/images/splash-icon.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "0LqHjUtIAm6p8okTMgEw3"
+uri = "file://artifacts/pulse/assets/images/doctor-featured.png"
+type = "image"
+title = "generated_image"

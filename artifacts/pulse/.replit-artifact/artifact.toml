@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "PULSE – Health Tech Solution"
+version = "1.0.0"
+id = "artifacts/pulse"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 22674
+
+[services.development]
+run = "pnpm --filter @workspace/pulse run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/pulse", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/pulse", "run", "serve" ]
+
+[services.env]
+PORT = "22674"
+BASE_PATH = "/"

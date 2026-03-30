@@ -1,0 +1,237 @@
+it is saying error change the all brand name @ Ra'ey @to @ PULSE -health-tech-solution @ and change the app logo to @pulse rate with deeplightwaterblue@ and you need to complete the task i have already gave u too that is my Ra'ey Mobile App:https://prestigious-porpoise-153.convex.app/    and use the typescript                                                                                                                                                   i wanna to UPDATE AND UPGRADE THE RA'EY MEDICINAL APP.
+THE MOBILE APP NAME : PULSE-health-tech-solution YOU MUST REFER THE WHOLE INFORMATION FROM THE UPLOADED PDF THIS IS REAL[NOT DEMO] ETHIOPIAN APP
+you mustn't to include the login and signup page in the intro if you se the Ra'ey app, just it have an intro like the Ra'ey App contain Glowing Intro but when we come to this app the whole app name is converted into PULSE-health tech solution and
+generally , when the user got into the app it show an intro like Ra'ey App [you did it before] and then it will redirect to the main dashboard
+and i wanna you to change the catagories that is already LISTED IN RA'EY APP that they are " all medicine,syrup and so on"[ THEY ARE THE COLLECTION AND CATAGORIES OF THE MEDICINE AND RELIEF] -- to --[THE COLLECTION AND CATAGORIES OF SPECIALIZED DOCTORS AND OTHER MEDICINE WORKERS ] LIKE ALL SPECIALISTES,dentist and so on. AND IN THE SEARCH ENGINE   CONTAIN THE BUTTON CALLED FIND NEARBY [ IT IS BETTER FOR FINDING THE SPECIALIST FOUND AROUND THE USER'S OWN LOCATION] if you see the Ra'ey app there are some navbars from that explore will not be changed and the others also ,but the nearby navbar will be changed to HEALTH CARE PROVIDERS {THAT CONTAIN HOSPITAL , PHARMACY } , and the app must include the dark and light mode and also language : English [standard], amharic, afaan oroomoo, Tigrigna and Somali language it must include these language and add some function and calculation in  1. Estimated Date of Delivery (Obstetrics)
+
+Definition: The date when a pregnant woman is expected to give birth. A normal pregnancy lasts between 38 and 42 weeks.
+Calculation Methods:
+Naegele’s Rule: This is the standard method, which adds 280 days (40 weeks) to the first day of the last normal menstrual period (LMP). It can also be calculated by adding 9 months and 7 days to the first day of the LMP.
+Ultrasound Dating: This is considered the most accurate method, particularly in the first trimester, where ultrasound scans (measuring the fetus's crown-rump length) can confirm or revise the EDD if it differs significantly from the LMP date.
+IVF Transfer Date: For pregnancies resulting from in vitro fertilization, the EDD is determined by the date of embryo retrieval or transfer.
+Accuracy: Only about 4-5% of women deliver on their exact EDD.
+Importance: Knowing the EDD is vital for:
+Scheduling prenatal care, screenings, and tests.
+Monitoring fetal growth and development.
+Managing potential preterm or post-term (overdue) pregnancies. make this function or calculator for this add the calculator of EDD IN THE YOU [NAVBAR] and call him EDD. and if you see some of the tabs found in YOU [navbar found in Ra'eys app] are malfunctional so add some functionality and use the logo from the pdf that is pulse and also the name of the application is PULSE-health-tech-solution . when you see the DOCTORS THERE ARE SOME GLITCH THAT IS WHEN I WANNA TO CONNECT TO THESE YOU MUST MAKE IT CONNECTED TO MUST THE GOOGLE MEET OR ANY OTHER PERMANENTLY WORKING MEETING STUFF FOR MAKING IT MORE PROFESSIONAL . and they try to connect to these doctors or any other specialist the website must redirect to the term and conditions before they pay the payment, and then they will complete the payment process by only one way that is TELEBIRR[ETHIOPIAN PAYMENT SYSTEM] THE REAL WORKING TELEBIRR MANAGMENT SYSTEM NOT FOR DEMO USE NOTIFICATION FOR VERIFICATION.THE DEFAULT THEME OF THE APP MUST BE WHITE BUT THEY CAN CHANGE IT TO DARK THEME AND YOU MUST REFER THE WHOLE COLORS FROM THE PULSE DESIGN PLAN.PDF . AND IN THE FEAUTURED BY IT WILL TALK ABOUT ONLY THE DOCTORS AND SPECIALISTS  EXPERIENCE AND THEIR WHOLE INFO LIKE RATING, ACHIEVEMENT AS PORTFOLIO. WHEN THE USER TRY TO GET CLINIC INFO LISTED IN HEALTH CARE PROVIDERS AND @ AMBULANCE BUTTON @ [ WHICH IS PERMANENTLY AND FIXEDLY STAYED USER EXISTED FROM THE APP ] THEY WILL DON'T PAY . BUT IF THEY WANT TO RATE THE DOCTORS ,ORGANIZATION AND OTHERS STUFF IF THEY WANT TO CONTINUE THEY NEED TO SIGN IN OR SIGN UP BY USING ONLY THEIR PHONE NUMBER USER NAME AND PASSWORD AS DOCTOR OR PATIENT THEY CAN UPLOAD THEIR PROFILE IMAGE THIER NAME AND SO ON CUSTOMIZATION AS THEY WANT AND LINK IT TO UNLIMITED DATABASE FOR EASE AND PERMANENT USAGE  .BUT WHEN WE TALK ABOUT THE AMBULANCE PERMANENT STATIC BUTTON IT IS BUTTON BUT WHEN WE CLICK IT USER WILL FOUND THE NEARBY AMBULANCE WITH THIER REAL {NOT DEMO} GOOGLE MAP LOCATION THEY CAN REFER FOR THEY CAN CALL AND GET EMEREGENCY FREELY WITH OUT PAYMENT TO ATTRACT THE USER'S ATTANTION. MAKE THE WHOLE THING ALL WORKING AND SO PROFESSIONAL I WANNA SEND IT TO THE BIGGEST PRIME MINISTER OF ETHIOPIA . this is the whole document make it squized by refering and doining understanding deeply by seeing the uploaded pdf and list the all needed colors for mobile app listed in pulse design plan.pdf and finally make squezzed xummurized prompt for the world hottest mobile app maker AI 🔥 1. FINAL UPGRADED APP CONCEPT
+App Name:
+
+PULSE – Health Tech Solution
+
+🎯 Core Vision:
+
+Transform Ra’ey App → into a real Ethiopian healthcare super-app
+Focused on:
+
+👨‍⚕️ Specialists (NOT medicines)
+📍 Location-based healthcare access
+🚑 Emergency services
+💳 Real Ethiopian payment (Telebirr)
+🌍 Multi-language accessibility
+🚀 2. USER FLOW (IMPROVED & PROFESSIONAL)
+🌟 Intro (Like Ra’ey — but upgraded)
+Glowing animation (PULSE logo)
+No login/signup shown
+Smooth transition → Dashboard
+🏠 Dashboard
+Search bar 🔍
+→ includes “Find Nearby” button (GPS-based)
+Featured Specialists (cards with rating, experience)
+Categories → 👇
+🧑‍⚕️ 3. NEW CATEGORIES (REPLACING MEDICINE)
+
+❌ OLD:
+
+Medicine, Syrup, etc.
+
+✅ NEW:
+
+All Specialists
+General Physicians
+Dentists
+Gynecologists
+Pediatricians
+Surgeons
+Mental Health Experts
+Pharmacists
+Nurses & Homecare
+📍 4. NAVIGATION (UPDATED)
+Bottom Navbar:
+Explore (UNCHANGED)
+Health Care Providers (NEW)
+→ Hospitals
+→ Clinics
+→ Pharmacies
+Nearby → REMOVED / REPLACED
+You (Profile + Tools)
+🚑 5. AMBULANCE (VERY IMPORTANT FEATURE)
+📌 Fixed Floating Button (Always visible)
+Opens:
+Nearby ambulances via Google Maps (REAL)
+Call directly 📞
+💥 FREE (No payment required)
+💳 6. PAYMENT SYSTEM (REAL)
+Flow:
+Select Doctor
+Redirect → Terms & Conditions
+Accept
+Pay via:
+Telebirr ONLY (REAL integration)
+Confirmation:
+SMS / Notification
+📞 7. DOCTOR CONNECTION (FIX GLITCH)
+
+Replace broken system with:
+
+✅ Google Meet API (preferred)
+OR Zoom API
+OR Built-in WebRTC video call
+
+After payment:
+→ Instant meeting link generated
+
+🧠 8. FEATURED SECTION (IMPORTANT CHANGE)
+
+Only show:
+
+Doctor Profile
+Experience
+Rating ⭐
+Certifications
+Portfolio / Achievements
+👤 9. AUTH SYSTEM (RULES)
+
+User can browse WITHOUT login for:
+
+Clinics
+Ambulance
+Providers
+
+Login required ONLY for:
+
+Booking
+Rating
+Payment
+Signup/Login:
+Phone number 📱 ONLY
+Username + Password
+Role:
+Patient
+Doctor
+🌍 10. MULTI-LANGUAGE SUPPORT
+
+Must include:
+
+🇬🇧 English (default)
+🇪🇹 Amharic
+Afaan Oromo
+Tigrinya
+Somali
+🌗 11. DARK / LIGHT MODE
+Default: White theme
+Toggle available
+Must follow PULSE color system 👇
+🎨 12. DESIGN SYSTEM (FROM PDF)
+🎯 Colors:
+Primary: #202937 (Dark Blue/Brown tone)
+Accent: #3765AF (Sky Blue)
+Surface: #1E293B (Slate Gray)
+UI Style:
+Glassmorphism cards ✨
+Bottom Navigation
+Clean modern layout
+Fonts:
+Headings → Sora
+Body → Inter
+Logo → Artemus Bold
+🧮 13. EDD CALCULATOR (YOU TAB)
+Feature Name:
+
+EDD (Estimated Delivery Date)
+
+Function:
+
+Using Naegele’s Rule:
+
+Input: Last Menstrual Period (LMP)
+Output: EDD
+
+👉 Logic:
+
+Add 280 days (40 weeks)
+Additional:
+Optional ultrasound correction
+IVF calculation option
+🧰 14. ADMIN + BACKEND (IMPORTANT)
+
+From PDF:
+
+Track all interactions
+Secure database
+Notifications:
+SMS
+App
+Store:
+User history
+Appointments
+⚠️ 15. LEGAL SYSTEM
+Show disclaimer before consultation:
+
+Platform is not responsible after connection
+
+🔥 FINAL PART (WHAT YOU ASKED)
+🧠 ULTRA-SQUEEZED PROMPT FOR AI APP BUILDER
+
+Use this in tools like:
+
+FlutterFlow
+Lovable AI
+Builder.ai
+Replit AI make it more smarterBuild a production-level mobile app called "PULSE – Health Tech Solution" inspired by the Ra’ey app but upgraded into a real Ethiopian healthcare platform.
+
+The app must start with a glowing intro screen (no login/signup) and automatically navigate to the dashboard.
+
+Replace all medicine-related categories with healthcare professionals:
+All Specialists, Dentists, Gynecologists, Pediatricians, Surgeons, Mental Health Experts, Pharmacists, Nurses, Homecare Providers.
+
+Add a smart search bar with a "Find Nearby" GPS button to locate doctors using real-time Google Maps integration.
+
+Modify navigation:
+
+Keep Explore
+Replace Nearby with "Health Care Providers" (Hospitals, Clinics, Pharmacies)
+Keep You tab (profile + tools)
+Add a permanent floating Ambulance button that shows real nearby ambulances using Google Maps and allows free direct calling (no payment required).
+
+Implement real Telebirr payment system:
+Flow: Select Doctor → Terms & Conditions → Payment → Confirmation via SMS/Notification.
+
+Fix doctor connection by integrating Google Meet or WebRTC for real-time consultation.
+
+In the "You" tab, add an EDD calculator using Naegele’s Rule (LMP + 280 days), including optional ultrasound and IVF calculation adjustments.
+
+Support multilingual UI:
+English (default), Amharic, Afaan Oromo, Tigrinya, Somali.
+
+Include dark/light mode (default white).
+
+Design system:
+Primary: #202937
+Accent: #3765AF
+Surface: #1E293B
+Fonts: Sora (headings), Inter (body), Artemus (logo)
+Use glassmorphism UI and bottom navigation.
+
+User authentication:
+Phone number only login/signup, role-based (Doctor/Patient).
+Login required only for booking, rating, payment.
+
+Backend:
+
+Secure database
+Store all interactions
+Admin dashboard
+Real-time notifications (SMS/app)
+Include doctor profiles with rating, experience, achievements, and portfolio.
+
+Ensure the system complies with Ethiopian regulations and is production-ready (not demo).
